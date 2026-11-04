@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "deafb713e28e42d260a061a5",
+  "owner": "nvqwmqs",
+  "repo": "page-482f1bcb49459280bcead577",
+  "title": "博纳斯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "482f1bcb49459280bcead577",
+      "a": "博纳斯",
+      "b": "",
+      "entity": "博纳斯",
+      "brand": "博纳斯",
+      "separator": "",
+      "path": "index.html",
+      "hash": "cb5f7feede1d1fb72caf47aba97643a4abdf29b28a1f306a56a37f8aec321244",
+      "content": {
+        "keyword1": "博纳斯",
+        "keyword2": "",
+        "primary_entity": "博纳斯",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "博纳斯机场套餐与使用说明集中整理，提供基础版、旗舰版和团队版方案对比，并介绍客户端准备、订阅购买与常见问题。",
+          "AI_DESCRIPTION": "博纳斯机场套餐与使用说明集中整理，提供基础版、旗舰版和团队版方案对比，并介绍客户端准备、订阅购买与常见问题。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root{--ink:#111;--paper:#f4f4f1;--white:#fff;--muted:#6d6d68;--line:#1c1c1c;--accent:#ff4d00}\n*{box-sizing:border-box}html{}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;line-height:1.7}a{color:inherit}aside{position:fixed;left:0;top:0;width:112px;height:100vh;border-right:2px solid var(--ink);padding:26px 18px;display:flex;flex-direction:column;justify-content:space-between;background:var(--paper);z-index:5}.brand-mini{font-weight:900;letter-spacing:-1px;font-size:22px}.side-nav{display:grid;gap:14px}.side-nav a{text-decoration:none;font-size:13px;font-weight:700}.side-nav a:hover{color:var(--accent)}.side-note{font-size:11px;color:var(--muted)}.page{margin-left:112px;overflow:hidden}.hero{min-height:92vh;border-bottom:2px solid var(--ink);display:flex;flex-direction:column;justify-content:space-between;padding:36px 5vw 26px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.hero h1{margin:5vh 0 2vh;font-size:clamp(84px,18vw,280px);line-height:.77;letter-spacing:-.09em;font-weight:1000;white-space:nowrap}.hero-bottom{display:grid;grid-template-columns:1.4fr .6fr;gap:5vw;align-items:end}.intro{font-size:clamp(20px,2.5vw,38px);font-weight:800;max-width:780px}.hero-index{justify-self:end;text-align:right;font-size:12px}.scroll{display:inline-block;margin-top:18px;font-size:13px;font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:4px}section{padding:88px 5vw;border-bottom:2px solid var(--ink)}.section-head{display:grid;grid-template-columns:180px 1fr;gap:30px;margin-bottom:45px}.section-no{font-size:13px;font-weight:800}.section-head h2{font-size:clamp(42px,6vw,84px);line-height:1;margin:0;letter-spacing:-.06em}.section-head p{max-width:610px;margin:18px 0 0;color:var(--muted)}.plans{display:grid;grid-template-columns:1fr 1fr;gap:24px}.plan{background:var(--white);border:2px solid var(--line);padding:30px;position:relative;min-height:480px}.plan.featured{background:var(--ink);color:var(--white)}.badge{position:absolute;right:-2px;top:-2px;background:var(--accent);color:var(--white);padding:8px 14px;font-size:12px;font-weight:900}.plan h3{font-size:30px;margin:0 0 18px}.price{font-size:48px;font-weight:900;line-height:1;margin:28px 0 6px}.annual{font-size:13px;color:var(--muted)}.featured .annual{color:#bbb}.plan ul{list-style:none;padding:22px 0 0;margin:0;border-top:1px solid currentColor}.plan li{padding:9px 0;border-bottom:1px solid #ddd}.featured li{border-color:#555}.plan-note{font-size:12px;color:var(--muted);margin-top:20px}.featured .plan-note{color:#bbb}.client-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.client-box{border:2px solid var(--line);padding:32px}.client-box h3{font-size:25px;margin:0 0 18px}.client-box ol{padding-left:22px;margin-bottom:0}.client-box li{margin:12px 0}.neutral{background:#e9e9e5}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--line)}.step{padding:28px;border-right:2px solid var(--line)}.step:last-child{border-right:0}.step b{display:block;color:var(--accent);font-size:13px;margin-bottom:20px}.step h3{font-size:20px;margin:0 0 10px}.faq-list{display:grid;gap:18px}.qa{display:grid;grid-template-columns:110px 1fr;gap:25px}.speaker{font-weight:900;font-size:13px}.bubble{background:var(--white);border:2px solid var(--line);padding:22px}.bubble h3{font-size:19px;margin:0 0 8px}.bubble p{margin:0;color:#444}.footer{padding:45px 5vw;display:flex;justify-content:space-between;gap:30px;font-size:13px}.footer strong{font-size:28px;letter-spacing:-.05em}@media(max-width:820px){aside{position:relative;width:100%;height:auto;border-right:0;border-bottom:2px solid var(--ink);padding:18px 20px;flex-direction:row;align-items:center}.side-nav{display:flex;overflow:auto;gap:16px}.side-nav a{white-space:nowrap}.side-note{display:none}.page{margin-left:0}.hero{min-height:78vh;padding:28px 20px 22px}.hero h1{font-size:24vw;margin:12vh 0 5vh}.hero-bottom{grid-template-columns:1fr}.hero-index{text-align:left;justify-self:start}.section-head{grid-template-columns:1fr;gap:10px}.plans,.client-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.step{border-right:0;border-bottom:2px solid var(--line)}.step:last-child{border-bottom:0}.qa{grid-template-columns:1fr;gap:8px}.footer{flex-direction:column}}\n</style><aside>\n<div class=\"brand-mini\">博纳斯</div>\n<nav class=\"side-nav\" aria-label=\"页面目录\">\n<a href=\"#plans\">套餐</a>\n<a href=\"#clients\">客户端</a>\n<a href=\"#guide\">使用说明</a>\n<a href=\"#faq\">常见问题</a>\n</nav>\n<div class=\"side-note\">套餐信息整理<br>查阅前请确认最新规则</div>\n</aside>\n<div class=\"page\">\n<header class=\"hero\">\n<div class=\"eyebrow\">BONASI · 服务信息指南</div>\n<h1>博纳斯</h1>\n<div class=\"hero-bottom\">\n<p class=\"intro\">想找适合自己的机场套餐？先把流量、设备数和使用需求放在一起比较，选起来更直观。</p>\n<div class=\"hero-index\">01 / OVERVIEW<br>套餐 · 客户端 · 说明 · FAQ<br><a class=\"scroll\" href=\"#plans\">向下查看 ↓</a></div>\n</div>\n</header>\n<main>\n<section id=\"plans\">\n<div class=\"section-head\">\n<div class=\"section-no\">01 / 套餐</div>\n<div><h2>三种方案，按需选择</h2><p>月付适合短期体验，年付更省心。下面列出的价格与权益来自当前提供的套餐参考信息，实际购买前请再次核对服务页面展示。</p></div>\n</div>\n<div class=\"plans\">\n<article class=\"plan\">\n<h3>基础版</h3>\n<div class=\"price\">¥15<span>/月</span></div>\n<div class=\"annual\">按年付仅需 ¥150/年</div>\n<ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul>\n<p class=\"plan-note\">适合个人轻度使用，先从基础需求开始。</p>\n</article>\n<article class=\"plan featured\">\n<span class=\"badge\">推荐关注</span>\n<h3>旗舰版</h3>\n<div class=\"price\">¥35<span>/月</span></div>\n<div class=\"annual\">按年付仅需 ¥350/年</div>\n<ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul>\n<p class=\"plan-note\">适合日常使用量较高、关注影音与游戏体验的用户。</p>\n</article>\n<article class=\"plan\">\n<h3>团队版</h3>\n<div class=\"price\">¥85<span>/月</span></div>\n<div class=\"annual\">按年付仅需 ¥850/年</div>\n<ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul>\n<p class=\"plan-note\">适合多人协作或设备数量较多的使用场景。</p>\n</article>\n<article class=\"plan\">\n<h3>选择提醒</h3>\n<p>流量按套餐周期计算，同时在线设备数也会受到所选方案限制。流媒体解锁、游戏加速与企业路由属于不同套餐权益，购买前请确认自己真正需要的功能。</p>\n<p class=\"plan-note\">本页不提供未确认的下载入口，购买与续费请前往你信任且已核验的服务页面。</p>\n</article>\n</div>\n</section>\n<section id=\"clients\">\n<div class=\"section-head\">\n<div class=\"section-no\">02 / 客户端</div>\n<div><h2>先把客户端准备好</h2><p>由于当前没有提供可确认的官方客户端名称与下载地址，不便直接列出安装包。首次使用可先向服务方索取对应设备的客户端、配置方式与操作说明。</p></div>\n</div>\n<div class=\"client-grid\">\n<article class=\"client-box\">\n<h3>常见设备类型</h3>\n<ol><li>Windows 电脑与 macOS 电脑</li><li>iPhone 与 Android 手机</li><li>支持配置订阅的浏览器或路由器设备</li></ol>\n</article>\n<article class=\"client-box neutral\">\n<h3>获取前核对</h3>\n<ol><li>确认客户端名称及适配系统</li><li>核对发布来源与版本说明</li><li>确认订阅链接或配置文件的使用方式</li><li>如需帮助，准备订单信息向服务方咨询</li></ol>\n</article>\n</div>\n</section>\n<section id=\"guide\">\n<div class=\"section-head\">\n<div class=\"section-no\">03 / 使用说明</div>\n<div><h2>从选择到连接</h2><p>把步骤做简单一点，通常就不会漏掉关键配置。下面是一套便于检查的基本流程。</p></div>\n</div>\n<div class=\"steps\">\n<article class=\"step\"><b>STEP 01</b><h3>确定套餐</h3><p>根据每月流量、同时在线设备数和附加权益选择方案，不为暂时用不到的功能额外付费。</p></article>\n<article class=\"step\"><b>STEP 02</b><h3>获取配置</h3><p>在已核验的服务页面完成购买后，查看服务方提供的客户端说明、订阅地址或配置文件。</p></article>\n<article class=\"step\"><b>STEP 03</b><h3>安装并连接</h3><p>按对应客户端指引完成导入，选择可用配置并测试网络。遇到问题时，先重启客户端，再核对配置是否过期。</p></article>\n</div>\n</section>\n<section id=\"faq\">\n<div class=\"section-head\">\n<div class=\"section-no\">04 / FAQ</div>\n<div><h2>常见问题，聊清楚就好</h2><p>关于套餐周期、设备数量、客户端和账户使用，这里整理了几类常见疑问。</p></div>\n</div>\n<div class=\"faq-list\">\n<article class=\"qa\"><div class=\"speaker\">你问：</div><div class=\"bubble\"><h3>基础版和旗舰版应该怎么选？</h3><p>如果每月使用量不高、设备不超过 3 台，基础版已经覆盖基础需求；如果经常使用影音或游戏，并且需要更多流量与设备支持，可以进一步考虑旗舰版。</p></div></article>\n<article class=\"qa\"><div class=\"speaker\">你问：</div><div class=\"bubble\"><h3>套餐里的设备数是什么意思？</h3><p>它表示套餐允许的同时在线设备数量。基础版为 3 台，旗舰版为 5 台，团队版为 20 台。超出权益范围时应先向服务方确认处理方式。</p></div></article>\n<article class=\"qa\"><div class=\"speaker\">你问：</div><div class=\"bubble\"><h3>在哪里下载客户端？</h3><p>当前资料没有提供可确认的客户端名称和下载地址，因此本页不放置下载按钮。建议向服务方索取官方客户端信息，并核对发布来源后再下载。</p></div></article>\n<article class=\"qa\"><div class=\"speaker\">你问：</div><div class=\"bubble\"><h3>月付和年付有什么区别？</h3><p>主要区别是计费周期与总额：基础版为每月 ¥15、年付 ¥150；旗舰版为每月 ¥35、年付 ¥350；团队版为每月 ¥85、年付 ¥850。</p></div></article>\n<article class=\"qa\"><div class=\"speaker\">你问：</div><div class=\"bubble\"><h3>连接后无法正常使用怎么办？</h3><p>先检查客户端状态、订阅配置和网络连接，再尝试重启客户端。如果问题持续，请准备设备系统、客户端版本和错误提示，向服务方提交工单。</p></div></article>\n<article class=\"qa\"><div class=\"speaker\">你问：</div><div class=\"bubble\"><h3>能否更换设备或增加在线数量？</h3><p>更换登录设备通常需要先确认账户是否支持多设备并存。若需要超过套餐所列的同时在线数量，请向服务方咨询升级或团队方案。</p></div></article>\n</div>\n</section>\n</main>\n<footer class=\"footer\">\n<div><strong>博纳斯</strong><p>套餐、客户端与使用信息指南</p></div>\n<div><p>页面信息仅供浏览与比较。价格、权益及可用性请以购买时服务页面展示为准。</p><a href=\"#\">返回顶部 ↑</a></div>\n</footer>\n</div>",
+          "hash": "d59da6210af5142a67f321e39a44a6770581148f1a5d51f753b3903ba7bd75e2",
+          "seo": {
+            "title": "博纳斯官网｜博纳斯机场套餐、客户端与使用说明",
+            "keywords": "博纳斯,博纳斯官网,博纳斯机场,博纳斯机场官网,机场套餐,机场客户端,机场使用说明",
+            "description": "博纳斯机场套餐与使用说明集中整理，提供基础版、旗舰版和团队版方案对比，并介绍客户端准备、订阅购买与常见问题。"
+          },
+          "provider": "deepseek",
+          "model": "qwen3.8-flash",
+          "design": {
+            "no": "6889",
+            "hero": "2 超大字号品牌名铺满首屏的海报式",
+            "palette": "10 黑白灰单色配一处强调色",
+            "nav": "2 左侧竖排目录",
+            "card": "2 粗描边直角",
+            "plans_view": "5 两栏对照配推荐标记",
+            "faq_view": "5 对话气泡式问答",
+            "tone": "2 亲切的朋友式口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gzmkc.cn",
+    "host": "p-cad230ee33.gzmkc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "8bf4861a3debef1bc5277d214644c175fd7fd941ce4ab5fb8480bc10b9aa80a8",
+    "sitemap.xml": "27fc37734c1c73af47d3cc3272645d52c401b7cb5235ab98f65c39278c19d338",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6023684b73955bb22acc4eee00d084197c635b954e00caaa219f2ec9aba67978",
+    "robots.txt": "3bab4b264b403fafcaa3e6373c0fe8719418e298a0f66607efc353d309226f7b",
+    "706d99069d0b176d0c221a426a7a96f5.txt": "4dabb5e5fa51805058b672a5ed384c46dd6faaf45ccb0896a702e6028309d80f"
+  },
+  "revision": "d949c5948fe2e05d2edeb26b06b83f4eca099e923622e52a7cba0b91934438f1"
+}

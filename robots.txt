@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-cad230ee33.gzmkc.cn/sitemap.xml
